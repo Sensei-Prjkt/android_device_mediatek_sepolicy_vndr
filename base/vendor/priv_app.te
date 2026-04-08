@@ -15,3 +15,6 @@ allowxperm priv_app proc_mtk_jpeg:file ioctl {
 # Operation: Migration
 # Purpose: allow priv_app to search debugfs_ion dir
 allow priv_app debugfs_ion:dir search;
+
+# Allow to find mtk_hal_mali_platform_default_service
+allow platform_app mtk_hal_mali_platform_default_service:service_manager find;

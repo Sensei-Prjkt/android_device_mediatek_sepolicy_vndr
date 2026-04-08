@@ -104,6 +104,9 @@ allow surfaceflinger hal_graphics_composer_default:file w_file_perms;
 # Purpose: adjust the cpu policy config
 get_prop(surfaceflinger, vendor_mtk_debug_sf_cpupolicy_prop)
 
+# Allow to find mtk_hal_mali_platform_default_service
+allow surfaceflinger mtk_hal_mali_platform_default_service:service_manager find;
+
 # for debug purpose
 allow surfaceflinger self:capability { net_admin sys_nice };
 allow surfaceflinger self:netlink_socket { read bind create };
