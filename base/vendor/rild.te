@@ -253,10 +253,15 @@ get_prop(rild, vendor_mtk_cnop_vowifi_prop)
 
 # Purpose: Allow rild to write NVRAM
 allow rild nvram_device:blk_file rw_file_perms;
-allow rild nvram_device:chr_file rw_file_perms;
 
 # Purpose: Allow rild to get/set wwan vote airplane property
 set_prop(rild, vendor_mtk_ril_vote_prop)
 
 # Purpose: Allow rild to get/set vendor_mtk_dc_call_prop
 set_prop(rild, vendor_mtk_dc_call_prop)
+
+# Allow access to bootconfig cmdline
+allow rild proc_bootconfig:file r_file_perms;
+
+# Allow access to GSI files within /metadata
+allow rild gsi_metadata_file:dir search;
