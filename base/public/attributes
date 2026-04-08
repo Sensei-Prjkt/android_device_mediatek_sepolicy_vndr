@@ -266,3 +266,16 @@ attribute hal_mtk_mali_platform_default_server;
 attribute hal_mtk_gpuserv;
 attribute hal_mtk_gpuserv_client;
 attribute hal_mtk_gpuserv_server;
+
+# Camera
+attribute hal_mtk_aov;
+attribute hal_mtk_aov_client;
+attribute hal_mtk_aov_server;
+
+attribute hal_mtk_atms;
+attribute hal_mtk_atms_client;
+attribute hal_mtk_atms_server;
+
+attribute hal_mtk_isphal;
+attribute hal_mtk_isphal_client;
+attribute hal_mtk_isphal_server;
