@@ -10,6 +10,7 @@ allow init system_file:system module_load;
 allow init debugfs_tracing:dir w_dir_perms;
 allow init debugfs_tracing:file w_file_perms;
 allow init sysfs_devices_system_cpu:file relabelfrom;
+allow init debugfs_bootreceiver_tracing:dir rw_dir_perms;
 
 domain_auto_trans(init, mtk_plpath_utils_exec, update_engine)
 
