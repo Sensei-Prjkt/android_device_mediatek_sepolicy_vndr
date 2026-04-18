@@ -1,0 +1,3 @@
+# Allow apps to read the GPU driver properties found in your vendor/build.prop
+get_prop(appdomain, graphics_config_prop)
+get_prop(surfaceflinger, graphics_config_prop)
